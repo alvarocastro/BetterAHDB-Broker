@@ -1,0 +1,5 @@
+package-as: BetterAHDB_Broker
+
+ignore:
+  - .luacheckrc
+  - .editorconfig
